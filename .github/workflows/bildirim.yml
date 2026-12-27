@@ -23,4 +23,4 @@ jobs:
           TOPIC: ${{ secrets.NTFY_TOPIC }}
           MESAJ: "${{ github.actor }}: ${{ github.event_name }} (${{ github.repository }})"
           LINK: ${{ github.event.repository.html_url }}
-        run: curl -fsS -H "Click: $LINK" -d "$MESAJ" "https://ntfy.sh/$TOPIC"
+        run: curl -fsS -H "Click:$LINK" -d "$MESAJ" "https://ntfy.sh/$TOPIC"
